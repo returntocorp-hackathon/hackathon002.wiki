@@ -22,10 +22,10 @@ A distributed memory caching system used by lots of tech companies, including Fa
 ### [cURL](https://github.com/returntocorp-hackathon/curl)
 You are probably familiar with this command line utility: cURL retrieves/sends files through URL syntax and can be found on most \*nix machines.
 
-### [FFmpeg]()
+### [FFmpeg](https://github.com/returntocorp-hackathon/FFmpeg)
 Handles multimedia data, particularly encoding of audio and video files. Projects such as VLC media player, Youtube, and Google Chrome use this library for media playback.
 
-### [vim]()
+### [vim](https://github.com/returntocorp-hackathon/vim)
 Vim is a popular text editor.
 
 ### [git]()
