@@ -37,6 +37,9 @@ Open source neural network framework with a large and ... whimsical ... communit
 ### [Tmux](https://github.com/returntocorp-hackathon/tmux)
 Tmux is a terminal multiplexer widely used on Linux machines.
 
+### [H2o](https://github.com/returntocorp-hackathon/h2o)
+TODO
+
 ### [Radare2]()
 Reverse-engineering framework which can be used for analyzing binaries, disassembling code, and more.
 
