@@ -43,7 +43,7 @@ H2O - the optimized HTTP/1, HTTP/2 server https://h2o.examp1e.net
 ### [Radare2](https://github.com/returntocorp-hackathon/radare2)
 Reverse-engineering framework which can be used for analyzing binaries, disassembling code, and more.
 
-### [Hashcat]()
+### [Hashcat](https://github.com/returntocorp-hackathon/hashcat)
 Password cracking tool often used to recover lost passwords, written predominantly in C.
 
 ### [Nginx]()
