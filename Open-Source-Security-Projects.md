@@ -19,7 +19,7 @@ A very popular, widely-used virtual private network application. Discovering vul
 ### [memcached](https://github.com/returntocorp-hackathon/memcached)
 A distributed memory caching system used by lots of tech companies, including Facebook.
 
-### [cURL]()
+### [cURL](https://github.com/returntocorp-hackathon/curl)
 You are probably familiar with this command line utility: cURL retrieves/sends files through URL syntax and can be found on most \*nix machines.
 
 ### [FFmpeg]()
