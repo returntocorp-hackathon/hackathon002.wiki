@@ -73,6 +73,9 @@ The official implementation of the Wayland windowing system, a new system used b
 ### [Electron](https://github.com/returntocorp-hackathon/electron)
 Build cross platform desktop apps with JavaScript, HTML, and CSS https://electronjs.org
 
+### [Bitcoin](https://github.com/returntocorp-hackathon/bitcoin)
+Bitcoin Core integration/staging tree https://bitcoin.org/en/download
+
 ### [Protobuf]()
 Protcol Buffers are Google's open-source format for serialization of data structures, similar to JSON.
 
