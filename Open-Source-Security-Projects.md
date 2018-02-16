@@ -79,7 +79,7 @@ Bitcoin Core integration/staging tree https://bitcoin.org/en/download
 ### [Protobuf](https://github.com/returntocorp-hackathon/protobuf)
 Protcol Buffers are Google's open-source format for serialization of data structures, similar to JSON.
 
-### [LevelDB]()
+### [LevelDB](https://github.com/returntocorp-hackathon/leveldb)
 A library that maps string keys to string values. Written at Google.
 
 ### [Aria2]()
