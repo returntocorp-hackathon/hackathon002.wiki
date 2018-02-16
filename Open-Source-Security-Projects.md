@@ -61,6 +61,9 @@ NumPy is the fundamental package for scientific computing with Python
 ### [KeepassX](https://github.com/returntocorp-hackathon/keepassx)
 KeePassX is a cross platform port of the windows application “Keepass Password Safe”. http://www.keepassx.org/
 
+### [i3](https://github.com/returntocorp-hackathon/i3)
+A tiling window manager https://i3wm.org/
+
 ### [X Windows](https://github.com/returntocorp-hackathon/xserver)
 The windowing system used by most \*nix GUIs.
 
