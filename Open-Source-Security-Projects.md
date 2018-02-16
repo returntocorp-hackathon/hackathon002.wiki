@@ -28,7 +28,7 @@ Handles multimedia data, particularly encoding of audio and video files. Project
 ### [vim](https://github.com/returntocorp-hackathon/vim)
 Vim is a popular text editor.
 
-### [git]()
+### [git](https://github.com/returntocorp-hackathon/git)
 One of the most popular version control systems today, and is often used by tech companies, open source projects, and amateurs alike.
 
 ### [Darknet]()
