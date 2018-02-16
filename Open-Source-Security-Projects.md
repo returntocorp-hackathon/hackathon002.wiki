@@ -70,6 +70,9 @@ The windowing system used by most \*nix GUIs.
 ### [Weston](https://github.com/returntocorp-hackathon/weston)
 The official implementation of the Wayland windowing system, a new system used by \*nix systems including Ubuntu 17.10.
 
+### [Electron](https://github.com/returntocorp-hackathon/electron)
+Build cross platform desktop apps with JavaScript, HTML, and CSS https://electronjs.org
+
 ### [Protobuf]()
 Protcol Buffers are Google's open-source format for serialization of data structures, similar to JSON.
 
