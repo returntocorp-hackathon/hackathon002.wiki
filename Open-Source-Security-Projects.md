@@ -31,7 +31,7 @@ Vim is a popular text editor.
 ### [git](https://github.com/returntocorp-hackathon/git)
 One of the most popular version control systems today, and is often used by tech companies, open source projects, and amateurs alike.
 
-### [Darknet]()
+### [Darknet](https://github.com/returntocorp-hackathon/darknet)
 Open source neural network framework with a large and ... whimsical ... community.
 
 ### [Tmux]()
