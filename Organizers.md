@@ -1,4 +1,4 @@
-Ret2Co Tasks
+R2C Tasks
 ============
 
 - [x] Build a VM that people can build that Ubuntu 17.10 based (same as our containers)
