@@ -82,6 +82,9 @@ Protcol Buffers are Google's open-source format for serialization of data struct
 ### [LevelDB](https://github.com/returntocorp-hackathon/leveldb)
 A library that maps string keys to string values. Written at Google.
 
+### [FlatBuffers](https://github.com/returntocorp-hackathon/flatbuffers)
+Memory Efficient Serialization Library http://google.github.io/flatbuffers/
+
 ### [Aria2]()
 A command line utility for downloading files using a variety of protocols, including BitTorrent and Metalink.
 
