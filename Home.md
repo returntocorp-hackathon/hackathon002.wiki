@@ -1,4 +1,4 @@
-Welcome to the Stanford Applied Cybersecurity - Ret2Co Hackathon!
+Welcome to the Stanford Applied Cybersecurity - R2C Hackathon!
 
 To get started:
 
