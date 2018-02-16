@@ -34,7 +34,7 @@ One of the most popular version control systems today, and is often used by tech
 ### [Darknet](https://github.com/returntocorp-hackathon/darknet)
 Open source neural network framework with a large and ... whimsical ... community.
 
-### [Tmux]()
+### [Tmux](https://github.com/returntocorp-hackathon/tmux)
 Tmux is a terminal multiplexer widely used on Linux machines.
 
 ### [Radare2]()
