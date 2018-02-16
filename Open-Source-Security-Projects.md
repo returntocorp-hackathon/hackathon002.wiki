@@ -76,7 +76,7 @@ Build cross platform desktop apps with JavaScript, HTML, and CSS https://electro
 ### [Bitcoin](https://github.com/returntocorp-hackathon/bitcoin)
 Bitcoin Core integration/staging tree https://bitcoin.org/en/download
 
-### [Protobuf]()
+### [Protobuf](https://github.com/returntocorp-hackathon/protobuf)
 Protcol Buffers are Google's open-source format for serialization of data structures, similar to JSON.
 
 ### [LevelDB]()
