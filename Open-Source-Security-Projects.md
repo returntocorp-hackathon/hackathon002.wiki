@@ -67,7 +67,7 @@ A tiling window manager https://i3wm.org/
 ### [X Windows](https://github.com/returntocorp-hackathon/xserver)
 The windowing system used by most \*nix GUIs.
 
-### [Weston]()
+### [Weston](https://github.com/returntocorp-hackathon/weston)
 The official implementation of the Wayland windowing system, a new system used by \*nix systems including Ubuntu 17.10.
 
 ### [Protobuf]()
