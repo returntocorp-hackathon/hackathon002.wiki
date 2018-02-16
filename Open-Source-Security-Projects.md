@@ -88,4 +88,12 @@ Memory Efficient Serialization Library http://google.github.io/flatbuffers/
 ### [Aria2](https://github.com/returntocorp-hackathon/aria2)
 A command line utility for downloading files using a variety of protocols, including BitTorrent and Metalink.
 
-// TODO: Add more projects
+### [V8](https://github.com/returntocorp-hackathon/v8)
+V8 is Google's open source JavaScript engine.
+
+### [XBMC](https://github.com/returntocorp-hackathon/xbmc)
+Kodi Home Theater Software
+
+### [UnZip](https://github.com/returntocorp-hackathon/unzip)
+UnZip is an extraction utility for archives compressed in .zip format
+
