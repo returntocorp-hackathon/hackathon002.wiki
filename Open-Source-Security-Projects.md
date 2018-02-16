@@ -10,10 +10,10 @@ A very well tested C project so it should be easy to make sure your fixes work
 ### [SciPy](https://github.com/returntocorp-hackathon/scipy)
 While python is a memory-safe language, a lot of key dependencies that are used by popular projects have bindings to Fortran, C, C++ where the memory-safety guarantees are no longer true.  
 
-### [PCRE]()
+### [PCRE](https://github.com/returntocorp-hackathon/PCRE)
 The Perl Compatible Regular Expressions library is still widely used, though most development and bugfix resources have moved to PCRE2.
 
-### [OpenVPN]()
+### [OpenVPN](https://github.com/returntocorp-hackathon/openvpn)
 A very popular, widely-used virtual private network application. Discovering vulnerabilities in this code base is challenging, but extremely valuable.
 
 ### [memcached](https://github.com/returntocorp-hackathon/memcached)
