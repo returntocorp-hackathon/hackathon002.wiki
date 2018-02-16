@@ -55,6 +55,12 @@ File syncing and sharing software with file encryption and group sharing, emphas
 ### [Nginx](https://github.com/returntocorp-hackathon/nginx)
 A popular web server which can also be used as a reverse proxy server or load balancer. Large, well-tested code base, so it should also be easy to test your fixes.
 
+### [Numpy](https://github.com/returntocorp-hackathon/numpy)
+NumPy is the fundamental package for scientific computing with Python
+
+### [KeepassX](https://github.com/returntocorp-hackathon/keepassx)
+KeePassX is a cross platform port of the windows application “Keepass Password Safe”. http://www.keepassx.org/
+
 ### [X Windows](https://github.com/returntocorp-hackathon/xserver)
 The windowing system used by most \*nix GUIs.
 
