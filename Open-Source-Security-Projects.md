@@ -99,3 +99,6 @@ UnZip is an extraction utility for archives compressed in .zip format
 
 ### [BIND](https://github.com/returntocorp-hackathon/bind9)
 The classic full-featured DNS implementation
+
+### [MoSH] (https://github.com/returntocorp-hackathon/mosh)
+A shell designed to support SSH even with poor network connection. This means a user can be momentarily disconnected from their session and return as if nothing happened.
