@@ -57,11 +57,11 @@ R2C Compilation Status For Projects
 - [x] xserver
 - [ ] sqlite (weird error--not sure if it can actually compile...)
 - [ ] aria2
-- [ ] bind9
+- [x] bind9
 - [ ] bitcoin FAIL
 - [x] curl
 - [ ] dangerous-c NO DATA IN REPO
-- [ ] darknet
+- [x] darknet
 - [x] electron
 - [x] FFmpeg
 - [ ] flatbuffers
