@@ -58,7 +58,7 @@ R2C Compilation Status For Projects
 - [ ] sqlite (weird error--not sure if it can actually compile...)
 - [ ] aria2
 - [x] bind9
-- [ ] bitcoin FAIL
+- [x] bitcoin
 - [x] curl
 - [ ] dangerous-c NO DATA IN REPO
 - [x] darknet
@@ -70,16 +70,16 @@ R2C Compilation Status For Projects
 - [ ] haproxy NOT INTEGRATED
 - [x] hashcat
 - [ ] i3
-- [ ] keepassx FAIL
-- [ ] leveldb
-- [ ] memcached
+- [x] keepassx
+- [x] leveldb
+- [x] memcached
 - [ ] Mirai-Source-Code NOT INTEGRATED
 - [x] mosh
 - [x] nginx
-- [ ] numpy   NOT INTEGRATED
-- [ ] openvpn FAIL
+- [x] numpy
+- [x] openvpn
 - [x] PCRE
-- [ ] protobuf
+- [ ] protobuf (FAIL--XML PARSE ERROR)
 - [ ] radare2
 - [x] redis
 - [ ] scipy FAIL
