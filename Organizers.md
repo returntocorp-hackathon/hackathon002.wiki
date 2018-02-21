@@ -47,3 +47,44 @@ Group Tasks/Discussion
 -- [ ] marketing
 -- [ ] opening statements? scope? responsible disclosure?
 -- [ ] 
+
+
+
+R2C Compilation Status For Projects
+--[x] vim
+--[ ] weston
+--[x] xbmc (needs kickoff)
+--[x] xserver
+--[ ] sqlite (weird error--not sure if it can actually compile...)
+--[ ] aria2
+--[ ] bind9
+--[ ] bitcoin FAIL
+--[x] curl
+--[ ] dangerous-c
+--[ ] darknet
+--[ ] electron
+--[x] FFmpeg
+--[ ] flatbuffers
+--[ ] git
+--[ ] h2o
+--[ ] hackathon002
+--[ ] haproxy
+--[ ] hashcat
+--[ ] i3
+--[ ] keepassx
+--[ ] leveldb
+--[ ] memcached
+--[ ] Mirai-Source-Code
+--[x] mosh
+--[ ] nginx
+--[ ] numpy
+--[ ] openvpn FAIL
+--[x] PCRE
+--[ ] protobuf
+--[ ] radare2
+--[x] redis
+--[ ] scipy
+--[ ] seafile
+--[ ] tmux
+--[ ] unzip
+--[ ] v8
