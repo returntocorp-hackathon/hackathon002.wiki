@@ -60,31 +60,30 @@ R2C Compilation Status For Projects
 - [ ] bind9
 - [ ] bitcoin FAIL
 - [x] curl
-- [ ] dangerous-c
+- [ ] dangerous-c NO DATA IN REPO
 - [ ] darknet
-- [ ] electron
+- [x] electron
 - [x] FFmpeg
 - [ ] flatbuffers
-- [ ] git
-- [ ] h2o
-- [ ] hackathon002
-- [ ] haproxy
-- [ ] hashcat
+- [x] git
+- [x] h2o
+- [ ] haproxy NOT INTEGRATED
+- [x] hashcat
 - [ ] i3
 - [ ] keepassx FAIL
 - [ ] leveldb
 - [ ] memcached
-- [ ] Mirai-Source-Code
+- [ ] Mirai-Source-Code NOT INTEGRATED
 - [x] mosh
-- [ ] nginx
-- [ ] numpy
+- [x] nginx
+- [ ] numpy   NOT INTEGRATED
 - [ ] openvpn FAIL
 - [x] PCRE
 - [ ] protobuf
 - [ ] radare2
 - [x] redis
-- [ ] scipy
+- [ ] scipy FAIL
 - [ ] seafile
-- [ ] tmux
-- [ ] unzip
+- [X] tmux
+- [ ] unzip  FAIL
 - [ ] v8
