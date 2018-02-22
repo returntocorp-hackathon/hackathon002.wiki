@@ -79,7 +79,7 @@ R2C Compilation Status For Projects
 - [x] numpy
 - [x] openvpn
 - [x] PCRE
-- [ ] protobuf (FAIL--XML PARSE ERROR)
+- [?] protobuf (FAIL--XML PARSE ERROR, integration successful on GCE environment)
 - [ ] radare2
 - [x] redis
 - [ ] scipy FAIL
